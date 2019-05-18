@@ -4,8 +4,7 @@ This report will contain 6 parts.
 * Brainstorm
 * Application
 * cost evaluation
-* What I have achieved
-* Conclusion
+* Conclusion and What I have achieved
 * Reference
 
 
